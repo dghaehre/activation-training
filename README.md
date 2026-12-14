@@ -1,6 +1,10 @@
 # Activation Club
 
-A single-page typing drill for spelling **activation**, made for Anna. Type the word five times to earn a shareable score. Accuracy measures correctly placed characters out of all characters entered, including mistakes you fix.
+A single-page typing drill made for Anna. The 20-word round mixes **activation** with **invitation**, **animation**, **adaptation**, **renovation**, and **navigation**. Type the prompted word and the round advances automatically. In Right to Left, start at the last letter of **activation** or **invitation** and work backwards. Next Letter reveals one letter at a time. The alarm intensifies every ten seconds, and at 40 seconds the current word starts fading and blurring.
+
+Sound starts enabled and plays after your first keypress or tap. A background synth loop speeds up and gets more dissonant every ten seconds. A wrong character triggers a scream and screen shake. Correct words and round results play chimes. Use the Sound button to mute everything. Reduced-motion mode disables the shake and keeps the word readable.
+
+The timer starts on your first character. Finish all 20 words before 50 seconds, or the round ends and reports how many words you completed. Scores are shareable, and your browser saves the fastest completed time. Accuracy counts correctly placed characters out of all characters entered, including mistakes you later fix.
 
 ## Preview and test
 

@@ -16,27 +16,33 @@
         <span class="brand-key" aria-hidden="true">a<span>.</span></span>
         <span>activation<span class="brand-accent">club</span></span>
       </div>
-      <span class="edition">The one-word typing club</span>
+      <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" hidden>
+        Sound <span id="sound-state" aria-hidden="true">On</span>
+      </button>
     </header>
 
     <main>
       <div class="intro">
         <h1>Practice makes<br><em>activation<span>.</span></em></h1>
-        <p>Five quick reps to get this one word into your fingers.</p>
+        <p>Twenty words. Beat the clock before the alarm takes over.</p>
       </div>
 
       <div class="trainer">
         <section class="card" id="practice" aria-label="Typing practice">
-          <div class="card-header">
-            <span id="rep-label">Rep 1 of 5</span>
+          <div class="card-header practice-header">
+            <span id="rep-label"></span>
+            <span class="timer"><span id="timer" role="timer" aria-label="Elapsed time">0:00.00</span>
+              <span id="time-limit" class="timer-limit"></span></span>
             <div class="rep-track" id="rep-track" aria-hidden="true"></div>
           </div>
 
+          <p class="challenge" role="status"><strong id="challenge-name"></strong><span id="challenge-hint"></span></p>
           <div class="typing-area" id="typing-area">
-            <label class="sr-only" for="entry">Type activation</label>
+            <label class="sr-only" id="entry-label" for="entry">Type the current word</label>
             <div class="word" id="word" aria-hidden="true"></div>
+            <span class="sr-only" id="next-letter" role="status"></span>
             <input id="entry" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
-              autocorrect="off" aria-describedby="typing-hint">
+              autocorrect="off" aria-describedby="challenge-name challenge-hint typing-hint">
           </div>
 
           <div class="encouragement" data-tone="ready">
@@ -47,12 +53,16 @@
 
         <section class="card result" id="result" aria-labelledby="result-title" hidden>
           <div class="card-header">
-            <span>Round complete</span>
-            <span class="result-check" aria-hidden="true">✓</span>
+            <span id="result-status"></span>
+            <span class="result-check" id="result-mark" aria-hidden="true"></span>
           </div>
-          <h2 id="result-title" tabindex="-1">You did it, Anna<span>!</span></h2>
+          <h2 id="result-title" tabindex="-1" aria-describedby="finish-time-label best-time"><span id="result-headline"></span><span>!</span></h2>
+          <div class="finish">
+            <p id="finish-time-label"><span id="time-label"></span><strong id="finish-time"></strong></p>
+            <p class="best-time" id="best-time"></p>
+          </div>
           <div class="score">
-            <p><strong id="completed-score">5/5</strong><span>Words completed</span></p>
+            <p><strong id="completed-score"></strong><span>Words completed</span></p>
             <p><strong id="accuracy-score"></strong><span>Keystroke accuracy</span></p>
           </div>
           <div class="result-actions">
