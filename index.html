@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17161b">
+  <meta name="description" content="A tiny typing drill for spelling activation.">
+  <title>Activation Club</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <div class="brand">
+        <span class="brand-key" aria-hidden="true">a<span>.</span></span>
+        <span>activation<span class="brand-accent">club</span></span>
+      </div>
+      <span class="edition">The one-word typing club</span>
+    </header>
+
+    <main>
+      <div class="intro">
+        <h1>Practice makes<br><em>activation<span>.</span></em></h1>
+        <p>Five quick reps to get this one word into your fingers.</p>
+      </div>
+
+      <div class="trainer">
+        <section class="card" id="practice" aria-label="Typing practice">
+          <div class="card-header">
+            <span id="rep-label">Rep 1 of 5</span>
+            <div class="rep-track" id="rep-track" aria-hidden="true"></div>
+          </div>
+
+          <div class="typing-area" id="typing-area">
+            <label class="sr-only" for="entry">Type activation</label>
+            <div class="word" id="word" aria-hidden="true"></div>
+            <input id="entry" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"
+              autocorrect="off" aria-describedby="typing-hint">
+          </div>
+
+          <div class="encouragement" data-tone="ready">
+            <span class="spark" aria-hidden="true">✦</span>
+            <p id="feedback" role="status">You can do it, Anna!</p>
+          </div>
+        </section>
+
+        <section class="card result" id="result" aria-labelledby="result-title" hidden>
+          <div class="card-header">
+            <span>Round complete</span>
+            <span class="result-check" aria-hidden="true">✓</span>
+          </div>
+          <h2 id="result-title" tabindex="-1">You did it, Anna<span>!</span></h2>
+          <div class="score">
+            <p><strong id="completed-score">5/5</strong><span>Words completed</span></p>
+            <p><strong id="accuracy-score"></strong><span>Keystroke accuracy</span></p>
+          </div>
+          <div class="result-actions">
+            <button id="copy-score" class="primary" type="button">Copy score</button>
+            <button id="play-again" class="secondary" type="button">Practice again</button>
+          </div>
+          <p id="copy-status" role="status" class="copy-status"></p>
+          <input id="manual-copy" class="manual-copy" aria-label="Score to copy" readonly hidden>
+        </section>
+
+        <div class="controls" id="controls">
+          <span id="typing-hint">Start typing to begin</span>
+          <button type="button" id="restart" aria-keyshortcuts="Escape">
+            <span class="shortcut" aria-hidden="true">esc</span> Restart round
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <span>Made for Anna<span class="footer-dot">.</span></span>
+    </footer>
+  </div>
+</body>
+</html>
